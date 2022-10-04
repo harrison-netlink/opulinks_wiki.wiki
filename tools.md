@@ -9,7 +9,7 @@
 
 ## OPL1000系列/OPL2500 固件打包和下载工具
  * [[文檔] 固件打包和下载工具说明]  
- * [[下载] Win10 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/Download/download_RELEASE.exe) 
+ * [[下载] Win10 版本]
 
 ## OPL1000系列/OPL2500 量产工具
  * [[文檔] 量产工具使用说明] 
