@@ -7,11 +7,9 @@
  * [CH340串口驱动程序](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CH340_Windows_Drivers) 
  * [CP210x串口驱动程序](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
-## OPL1000 固件打包和下载工具
+## OPL1000系列/OPL2500 固件打包和下载工具
  * [[文檔] 固件打包和下载工具说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-patch-download-tool-user-guide_UG1-05-1.pdf)  
- * [网页版使用说明文档](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/Download/OPL1000-patch-download-tool-user-guide.mht) 
  * [[下载] Win10 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/Download/download_RELEASE.exe) 
- * [[下载] WinXP 版本](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/Download/download_RELEASE_XP.exe) 
 
 ## OPL1000 量产工具
  * [[文檔] 量产工具使用说明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/MP_Tool/Download_Tool/MP_download_tool/OPL1000-multiple-dev-download-tool-user-guide_UG1-09-1.pdf) 
