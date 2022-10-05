@@ -20,18 +20,18 @@
 ![MPTool](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/Tools/Windows/MPTool/MPTool.png)
 
 ## Opulinks Wireless Utilities APP 下载
- * [[文檔] OPL1000 series/OPL2500设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-3.pdf)    
+ * [[文檔] OPL1000系列/OPL2500 设定蓝牙配网及蓝牙OTA操作说明](https://github.com/Opulinks-Tech/Document/raw/master/SDK/zh_CN/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_UG1-15-3.pdf)    
 >Android   
- * [[下载] OPL1000 series/OPL2500蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z) 
+ * [[下载] OPL1000系列/OPL2500 蓝牙配网Andriod应用程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z) 
  * 请直接在手机Google Play上搜寻” **Opulinks** ”下载即可  
 ![OpulinsAPP_Android](https://github.com/patty-kuo/WIKI_test/blob/master/app_Android.PNG)  
 >IOS
  * 请直接在手机APP Store上搜寻” **Opulinks** ”下载即可  
 ![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
 >WeChat  
- * [[下载] OPL1000 series/OPL2500蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z) 
+ * [[下载] OPL1000系列/OPL2500 蓝牙配网微信小程序源码](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z) 
  
-## OPL1000 series/OPL2500 量产RF测试工具
+## OPL1000系列/OPL2500 量产RF测试工具
  * [基于IQ2010的测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
  * [基于iTest的测试工具](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool_with_iTest) 
  * [[文檔] 基于Litepoint射频测试工具安装說明](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_tool_with_Litepoint_Installation_Guide.pdf) 
