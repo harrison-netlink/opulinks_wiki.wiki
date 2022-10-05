@@ -10,7 +10,7 @@
 
 ## OPL1000 series/OPL2500 Image Packing and Download Tool for Development
  * [[Doc] User Guide]
- * [[Download] Download Tool](https://github.com/Opulinks-Tech/OPL1000A2-Iot-Solution/blob/master/Tool/Download/download_RELEASE.exe) 
+ * [[Download] Download Tool](https://github.com/NetlinkPmTeam/WIKI_test/raw/master/Tools/Windows/DownloadTool/DownloadTool.zip) 
 
 ![DownloadTool](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/Tools/Windows/DownloadTool/DownloadTool.png)
 
