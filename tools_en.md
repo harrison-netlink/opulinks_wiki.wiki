@@ -21,17 +21,17 @@
 ![MPTool](https://github.com/NetlinkPmTeam/WIKI_test/blob/master/Tools/Windows/MPTool/MPTool.png)
    
 ## Opulinks Wireless Utilities APP Download
- * [[Doc] OPL1000 BLE setup network user guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf)   
+ * [[Doc] OPL1000 series/OPL2500 BLE setup network user guide](https://github.com/Opulinks-Tech/Document/raw/master/SDK/en/OPL1000-Demo-BLE-setup-network-and-BLE-OTA-guide_ENG.pdf)   
 >Android
- * [[Download] OPL1000 BLE config AP by Andriod apk](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)
- * [[Download] OPL1000 BLE config AP use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)  
->WeChat  
- * [[Download] OPL1000 BLE config AP use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)    
+ * [[Download] OPL1000 series/OPL2500 BLE config AP by Andriod apk](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app.apk)
+ * [[Download] OPL1000 series/OPL2500 BLE config AP use Andriod source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/opulinks_iot_app_src.7z)      
 >IOS  
  * Please search "Opulinks" in APP Store   
-![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)  
+![OpulinsAPP_IOS](https://github.com/patty-kuo/WIKI_test/blob/master/app.PNG)
+>WeChat  
+ * [[Download] OPL1000 series/OPL2500 BLE config AP use WeChat source code](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Demo/BLE_Config_AP/OBWappforWechatminiprogram.7z)
 
-## OPL1000 RF Test Tool
+## OPL1000 series/OPL2500 RF Test Tool
  * [RF Test Tool with IQ2010](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool) 
  * [RF Test Tool with iTest](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_Tool_with_iTest) 
  * [[Doc_ZH] RF Test Tool with Litepoint Installation Guide](https://github.com/Opulinks-Tech/OPL1000A2-SDK/raw/master/Tool/MP_Tool/RF_Test_Tool/RF_Test_tool_with_Litepoint_Installation_Guide.pdf) 
