@@ -4,7 +4,7 @@
  [![doc_button](https://github.com/patty-kuo/WIKI_test/blob/master/docu_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Documents_EN)  [![sol_en_button](https://github.com/patty-kuo/WIKI_test/blob/master/sol_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Solution_EN) [![demo&ref_button](https://github.com/patty-kuo/WIKI_test/blob/master/ref_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/reference_demo_EN)  [![tools_button](https://github.com/patty-kuo/WIKI_test/blob/master/tool_en.PNG)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/tools_EN)  [![video_button](https://github.com/patty-kuo/WIKI_test/blob/master/video_button_en.png)](https://github.com/Opulinks-Tech/OpulinksTech-WIKI/wiki/Product_Video_EN)     
   
 
-## OPL1000 DEVKIT Driver  
+## OPL1000 series/OPL2500 DEVKIT Driver  
  * [CH340 Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CH340_Windows_Drivers) 
  * [CP210x Windows Drivers](https://github.com/Opulinks-Tech/OPL1000A2-SDK/tree/master/Tool/CP210x_Windows_Drivers) 
 
